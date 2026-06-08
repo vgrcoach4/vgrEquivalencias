@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Generador</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>Generador alimentos</h2>
+
+  <input id="nombre" placeholder="Nombre">
+
+  <input id="kcal" type="number" placeholder="Kcal">
+
+  <input id="prote" type="number" placeholder="Proteínas">
+
+  <input id="hc" type="number" placeholder="Hidratos">
+
+  <input id="grasas" type="number" placeholder="Grasas">
+
+  <select id="tipo">
+    <option value="hc">Hidrato</option>
+    <option value="prote">Proteína</option>
+    <option value="grasa">Grasa</option>
+  </select>
+
+  <button onclick="generar()">
+    Generar JSON
+  </button>
+
+  <pre id="resultado"></pre>
+
+</div>
+
+<script src="generador.js"></script>
+
+</body>
+</html>

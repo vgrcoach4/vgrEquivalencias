@@ -1,0 +1,626 @@
+{
+  "hidratos": {
+
+    "arroz": {
+      "nombre": "Arroz",
+      "kcal": 359,
+      "hc": 79.24,
+      "prote": 6.56,
+      "grasas": 0.55,
+      "tipo": "hc"
+    },
+    "arrozbasmati": {
+      "nombre": "Arroz Basmati",
+      "kcal": 353.4,
+      "hc": 78,
+      "prote": 9,
+      "grasas": 0.6,
+      "tipo": "hc"
+    },
+    "arrozintegral": {
+      "nombre": "Arroz Integral",
+      "kcal": 358.8,
+      "hc": 76.17,
+      "prote": 7.5,
+      "grasas": 2.68,
+      "tipo": "hc"
+    },
+    "pasta": {
+      "nombre": "Pasta",
+      "kcal": 131,
+      "hc": 25,
+      "prote": 5,
+      "grasas": 1.1,
+      "tipo": "hc"
+    },
+     "pastaintegral": {
+      "nombre": "Pasta Integral",
+      "kcal": 323.6,
+      "hc": 62,
+      "prote": 13.5,
+      "grasas": 2.4,
+      "tipo": "hc"
+    },
+     "panintegral": {
+      "nombre": "Pan 100% integral",
+      "kcal": 220.9,
+      "hc": 36,
+      "prote": 10,
+      "grasas": 4.1,
+      "tipo": "hc"
+    },
+    "tostadacerealsemillas": {
+      "nombre": "Tostada cn cereal y semillas",
+      "kcal": 409,
+      "hc": 57,
+      "prote": 16,
+      "grasas": 13,
+      "tipo": "hc"
+    },
+    "avena": {
+      "nombre": "Avena",
+      "kcal": 355,
+      "hc": 59,
+      "prote": 14,
+      "grasas": 7,
+      "tipo": "hc"
+    },
+    "copozmaiz": {
+      "nombre": "Copos de Maiz",
+      "kcal": 339.7,
+      "hc": 74,
+      "prote": 8,
+      "grasas": 12,
+      "tipo": "hc"
+    },
+    "muesli": {
+      "nombre": "Muesli 0% Azucares",
+      "kcal": 401,
+      "hc": 52,
+      "prote": 8.8,
+      "grasas": 12,
+      "tipo": "hc"
+    },
+    "arrocitas": {
+      "nombre": "Arrocitas",
+      "kcal": 359.2,
+      "hc": 75,
+      "prote": 8.5,
+      "grasas": 2.8,
+      "tipo": "hc"
+    },
+    "fajitaintegral": {
+      "nombre": "Fajita Integral",
+      "kcal": 278.5,
+      "hc": 45,
+      "prote": 10,
+      "grasas": 6.5,
+      "tipo": "hc"
+    },
+    "patatacocida": {
+      "nombre": "Patata cocida",
+      "kcal": 82.51,
+      "hc": 18.22,
+      "prote": 2.16,
+      "grasas": 0.11,
+      "tipo": "hc"
+    },
+    "patataalhorno": {
+      "nombre": "Patata al Horno",
+      "kcal": 94.26,
+      "hc": 21.39,
+      "prote": 1.95,
+      "grasas": 0.1,
+      "tipo": "hc"
+    },
+    "boniato": {
+      "nombre": "Boniato",
+      "kcal": 101,
+      "hc": 23.98,
+      "prote": 1.48,
+      "grasas": 0.13,
+      "tipo": "hc"
+    },
+    "calabaza": {
+      "nombre": "Calabaza asada",
+      "kcal": 40.82,
+      "hc": 8.49,
+      "prote": 1.13,
+      "grasas": 0.26,
+      "tipo": "hc"
+    },
+    "calabazacocida": {
+      "nombre": "Calabaza Cocida",
+      "kcal": 39.16,
+      "hc": 8.06,
+      "prote": 1.1,
+      "grasas": 0.28,
+      "tipo": "hc"
+    },
+    "miel": {
+      "nombre": "Miel",
+      "kcal": 334,
+      "hc": 83,
+      "prote": 0.5,
+      "grasas": 0,
+      "tipo": "hc"
+    },
+    "yogurtnatural": {
+      "nombre": "Yogurt Natural",
+      "kcal": 63.7,
+      "hc": 5.2,
+      "prote": 3.3,
+      "grasas": 3.3,
+      "tipo": "hc"
+    },
+    "lechesemidesnatada": {
+      "nombre": "Leche Semidesnatada",
+      "kcal": 45.6,
+      "hc": 4.7,
+      "prote": 3.1,
+      "grasas": 1.6,
+      "tipo": "hc"
+    },
+    "lentejas": {
+      "nombre": "Lentejas FRASCO",
+      "kcal": 85,
+      "hc": 12,
+      "prote": 6.0,
+      "grasas": 0.6,
+      "tipo": "hc"
+    },
+    "lentejassecas": {
+      "nombre": "Lentejas SECAS",
+      "kcal": 349.91,
+      "hc": 60.1,
+      "prote": 24.7,
+      "grasas": 1.19,
+      "tipo": "hc"
+    },
+    "alubiablanca": {
+      "nombre": "Alubia Blanca/ poroto (FRASCO)",
+      "kcal": 69,
+      "hc": 12,
+      "prote": 5.3,
+      "grasas": 0,
+      "tipo": "hc"
+    },
+    "quinoa(cruda)": {
+     "nombre": "Quinoa (cruda)",
+     "kcal": 339,
+     "prote": 14,
+     "hc": 66.05,
+     "grasas": 6.1,
+     "tipo": "hc"
+    }
+  },
+
+  "proteinas": {
+
+    "pollo": {
+      "nombre": "Pechuga de pollo",
+      "kcal": 105,
+      "prote": 22,
+      "grasas": 1.7,
+      "hc": 0,
+      "tipo": "prote"
+    },
+    "muslopollos/p": {
+     "nombre": "Muslo pollo S/P",
+     "kcal": 168,
+     "prote": 24.4,
+     "hc": 0,
+     "grasas": 7.1,
+     "tipo": "prote"
+    },
+    "muslopolloc/p": {
+     "nombre": "Muslo pollo C/P",
+     "kcal": 231,
+     "prote": 19.5,
+     "hc": 0,
+     "grasas": 3.4,
+     "tipo": "prote"
+    },
+    "salmon": {
+      "nombre": "Salmón",
+      "kcal": 208,
+      "prote": 20,
+      "grasas": 13,
+      "hc": 0,
+      "tipo": "prote"
+    },
+    "salmónahumado": {
+      "nombre": "Salmón Ahumado",
+     "kcal": 145,
+     "prote": 18.9,
+     "hc": 0,
+     "grasas": 7.7,
+     "tipo": "prote"
+    },
+    "atunalnatural": {
+     "nombre": "Atún al Natural",
+     "kcal": 96,
+     "prote": 24,
+     "hc": 0,
+     "grasas": 0,
+     "tipo": "prote"
+    },
+
+   "terneramagra": {
+     "nombre": "Ternera Magra",
+     "kcal": 127.39,
+     "prote": 21.7,
+     "hc": 0,
+     "grasas": 4.51,
+     "tipo": "prote"
+    },
+    "bondiola": {
+     "nombre": "Bondiola",
+     "kcal": 161,
+     "prote": 19,
+     "hc": 1,
+     "grasas": 9,
+     "tipo": "prote"
+    },
+    "jamonserrano": {
+     "nombre": "Jamón Serrano",
+     "kcal": 299.5,
+     "prote": 31,
+     "hc": 1,
+     "grasas": 18.7,
+     "tipo": "prote"
+    },
+    "jamoncocido": {
+     "nombre": "Jamón Cocido",
+     "kcal": 138.56,
+     "prote": 22.39,
+     "hc": 5,
+     "grasas": 5,
+     "tipo": "prote"
+    },
+    "secretocerdo": {
+     "nombre": "Secreto de cerdo",
+     "kcal": 145.9,
+     "prote": 19.10,
+     "hc": 0.5,
+     "grasas": 7.5,
+     "tipo": "prote"
+    },
+    "filetlomocerdo": {
+     "nombre": "Filet de lomo (cerdo)",
+     "kcal": 111.5,
+     "prote": 19,
+     "hc": 1,
+     "grasas": 3.5,
+     "tipo": "prote"
+    },
+    "chuletacerdo": {
+     "nombre": "Chuleta de cerdo",
+     "kcal": 152,
+     "prote": 21.8,
+     "hc": 0,
+     "grasas": 7.2,
+     "tipo": "prote"
+    },
+    "cerdo": {
+     "nombre": "Cerdo",
+     "kcal": 262.72,
+     "prote": 27.34,
+     "hc": 0,
+     "grasas": 17.04,
+     "tipo": "prote"
+    },
+    "merluza": {
+     "nombre": "Merluza",
+     "kcal": 87.77,
+     "prote": 17.79,
+     "hc": 0.17,
+     "grasas": 1.77,
+     "tipo": "prote"
+    },
+    "gambas": {
+     "nombre": "Gambas",
+     "kcal": 102.79,
+     "prote": 19.71,
+     "hc": 1.06,
+     "grasas": 2.19,
+     "tipo": "prote"
+    },
+    "tofu": {
+     "nombre": "Tofú",
+     "kcal": 110.1,
+     "prote": 11.1,
+     "hc": 0.9,
+     "grasas": 6.9,
+     "tipo": "prote"
+    },
+    "quesopadano": {
+     "nombre": "Queso Rallado Padano",
+     "kcal": 393,
+     "prote": 33,
+     "hc": 0,
+     "grasas": 29,
+     "tipo": "prote"
+    },
+    "mozzarellarallada": {
+     "nombre": "Mozzarella Rallada (mercadona)",
+     "kcal": 283,
+     "prote": 21,
+     "hc": 2.5,
+     "grasas": 21,
+     "tipo": "prote"
+    },
+    "yogurtserpro": {
+     "nombre": "Yogurt Ser Pro",
+     "kcal": 75.4,
+     "prote": 8.6,
+     "hc": 8,
+     "grasas": 1,
+     "tipo": "prote"
+    },
+    "semillaschia": {
+     "nombre": "Semillas de Chia (prote)",
+     "kcal": 404.4,
+     "prote": 22,
+     "hc": 2.6,
+     "grasas": 34,
+     "tipo": "prote"
+    },
+    "sojatexturizada": {
+     "nombre": "Soja Texturizada",
+     "kcal": 331.2,
+     "prote": 50,
+     "hc": 13,
+     "grasas": 8.8,
+     "tipo": "prote"
+    },
+    "cremacacahuate": {
+     "nombre": "Crema Cacahuates",
+     "kcal": 598,
+     "prote": 30,
+     "hc": 7,
+     "grasas": 50,
+     "tipo": "prote"
+    },
+    "wheyprotein": {
+      "nombre": "WHEY PROTEIN",
+      "kcal": 407.7,
+      "prote": 90,
+      "grasas": 3.3,
+      "hc": 4.5,
+      "tipo": "prote"
+    },
+   "claradehuevo(hacendado)": {
+     "nombre": "Clara de huevo (Hacendado)",
+     "kcal": 42,
+     "prote": 11,
+     "hc": 0.5,
+     "grasas": 0.5,
+     "tipo": "prote"
+    },
+    "huevo": {
+     "nombre": "Huevo (unidad)",
+     "kcal": 155,
+     "prote": 13,
+     "grasas": 11,
+     "hc": 1,
+     "tipo": "prote",
+     "unidad": "unidad",
+     "gramosUnidad": 32.5
+    },
+    
+    "quesoelemental": {
+      "nombre": "Queso Elemental (prote)",
+      "kcal": 369,
+      "grasas": 29,
+      "prote": 27,
+      "hc": 0.5,
+      "tipo": "grasa"
+    },
+    "quesofrescobatido0%": {
+     "nombre": "Queso Fresco Batido 0%",
+     "kcal": 46,
+     "prote": 8,
+     "hc": 3.5,
+     "grasas": 0.5,
+     "tipo": "prote"
+    },
+    "mozzarellalight(hacendado)": {
+     "nombre": "Mozzarella Light (Hacendado)",
+     "kcal": 153,
+     "prote": 17,
+     "hc": 1.0,
+     "grasas": 9,
+     "tipo": "prote"
+    },
+    "quesodecabra(rulo)": {
+     "nombre": "Queso de cabra (Rulo)",
+     "kcal": 290,
+     "prote": 19.5,
+     "hc": 1.0,
+     "grasas": 23.1,
+     "tipo": "prote"
+    },
+    "ricotta": {
+     "nombre": "Ricotta",
+     "kcal": 160,
+     "prote": 10,
+     "hc": 3,
+     "grasas": 12,
+     "tipo": "prote"
+    }
+  },
+
+  "grasas": {
+
+    "aceite": {
+      "nombre": "Aceite de oliva",
+      "kcal": 900,
+      "grasas": 100,
+      "prote": 0,
+      "hc": 0,
+      "tipo": "grasa"
+    },
+    "aguacate": {
+      "nombre": "Aguacate/ Palta",
+      "kcal": 174.06,
+      "grasas": 14.66,
+      "prote": 2,
+      "hc": 8.53,
+      "tipo": "grasa"
+    },
+    "guacamole": {
+      "nombre": "Guacamole Eroski",
+      "kcal": 130.4,
+      "grasas": 10,
+      "prote": 2.1,
+      "hc": 8,
+      "tipo": "grasa"
+    },
+    "humusclasico": {
+      "nombre": "Humus Clasico",
+      "kcal": 289.9,
+      "grasas": 25.5,
+      "prote": 6.4,
+      "hc": 8.7,
+      "tipo": "grasa"
+    },
+    "semillaschia": {
+      "nombre": "Semillas de chica (grasas)",
+      "kcal": 404.4,
+      "grasas": 34,
+      "prote": 22,
+      "hc": 2.6,
+      "tipo": "grasa"
+    },
+    "frutossecos": {
+      "nombre": "Frutos Secos",
+      "kcal": 568.3,
+      "grasas": 51.3,
+      "prote": 1.3,
+      "hc": 25.35,
+      "tipo": "grasa"
+    },
+    "cocorallado": {
+      "nombre": "Coco rallado",
+      "kcal": 645.9,
+      "grasas": 64.3,
+      "prote": 7.9,
+      "hc": 8.9,
+      "tipo": "grasa"
+    },
+    "lechealmendras": {
+      "nombre": "Leche de almendras 0%",
+      "kcal": 15.4,
+      "grasas": 1.4,
+      "prote": 0.7,
+      "hc": 0,
+      "tipo": "grasa"
+    },
+    "lecheentera": {
+      "nombre": "Leche Entera",
+      "kcal": 63.6,
+      "grasas": 4,
+      "prote": 3.1,
+      "hc": 3.8,
+      "tipo": "grasa"
+    },
+    "yogurtgriego": {
+      "nombre": "Yogurt Griego",
+      "kcal": 128.4,
+      "grasas": 10.8,
+      "prote": 3.9,
+      "hc": 3.9,
+      "tipo": "grasa"
+    },
+    "choconegro": {
+      "nombre": "Chocolate 85%",
+      "kcal": 568.75,
+      "grasas": 48.75,
+      "prote": 15.5,
+      "hc": 20,
+      "tipo": "grasa"
+    },
+    "cremacacahuates": {
+      "nombre": "Crema Cacahuates (grasa)",
+      "kcal": 598,
+      "grasas": 50,
+      "prote": 30,
+      "hc": 7,
+      "tipo": "grasa"
+    },
+    "cremanata": {
+      "nombre": "Crema o Nata",
+      "kcal": 331,
+      "grasas": 35,
+      "prote": 1.5,
+      "hc": 2.5,
+      "tipo": "grasa"
+    },
+    "quesovacatiernoroncero": {
+      "nombre": "Queso de Vaca tierno (Roncero)",
+      "kcal": 469.8,
+      "grasas": 33,
+      "prote": 21.6,
+      "hc": 21.6,
+      "tipo": "grasa"
+    },
+    "quesodecabra(rulo)": {
+      "nombre": "Queso de cabra (Rulo)",
+     "kcal": 290,
+     "prote": 19.5,
+     "hc": 1.0,
+     "grasas": 23.1,
+     "tipo": "grasa"
+    },
+    "quesoblancountar": {
+      "nombre": "Queso blanco Untar",
+      "kcal": 243.6,
+      "grasas": 24,
+      "prote": 4.1,
+      "hc": 2.8,
+      "tipo": "grasa"
+    },
+    "quesountar": {
+      "nombre": "Queso Untar Finlandia",
+      "kcal": 238.6,
+      "grasas": 23,
+      "prote": 4.2,
+      "hc": 3.7,
+      "tipo": "grasa"
+    },
+    "cremac": {
+      "nombre": "Queso CREMAC",
+      "kcal": 90.3,
+      "grasas": 7.5,
+      "prote": 5.7,
+      "hc": 0,
+      "tipo": "grasa"
+    },
+    "mozzarellarallada": {
+     "nombre": "Mozzarella (mercadona)",
+     "kcal": 283,
+     "prote": 21,
+     "hc": 2.5,
+     "grasas": 21,
+     "tipo": "grasa"
+    },
+    "quesoelemental": {
+      "nombre": "Queso Elemental",
+      "kcal": 369,
+      "grasas": 29,
+      "prote": 27,
+      "hc": 0.5,
+      "tipo": "grasa"
+    },
+    "ricotta": {
+     "nombre": "Ricotta",
+     "kcal": 160,
+     "prote": 10,
+     "hc": 3,
+     "grasas": 12,
+     "tipo": "grasa"
+    }
+
+  }
+}
