@@ -342,7 +342,7 @@
      "grasas": 29,
      "tipo": "prote"
     },
-    "mozzarellarallada": {
+    "mozzarallada": {
      "nombre": "Mozzarella Rallada (mercadona)",
      "kcal": 283,
      "prote": 21,
@@ -358,7 +358,7 @@
      "grasas": 1,
      "tipo": "prote"
     },
-    "semillaschia": {
+    "schia": {
      "nombre": "Semillas de Chia (Prote)",
      "kcal": 404.4,
      "prote": 22,
@@ -374,7 +374,7 @@
      "grasas": 8.8,
      "tipo": "prote"
     },
-    "cremacacahuate": {
+    "pastacacahuate": {
      "nombre": "Crema Cacahuates",
      "kcal": 598,
      "prote": 30,
@@ -409,13 +409,13 @@
      "gramosUnidad": 32.5
     },
     
-    "quesoelemental": {
+    "qelemental": {
       "nombre": "Queso Elemental (prote)",
       "kcal": 369,
       "grasas": 29,
       "prote": 27,
       "hc": 0.5,
-      "tipo": "grasa"
+      "tipo": "prote"
     },
     "quesofrescobatido0%": {
      "nombre": "Queso Fresco Batido 0%",
@@ -433,7 +433,7 @@
      "grasas": 9,
      "tipo": "prote"
     },
-    "quesodecabra(rulo)": {
+    "rulodecabra": {
      "nombre": "Queso de cabra (Rulo)",
      "kcal": 290,
      "prote": 19.5,
