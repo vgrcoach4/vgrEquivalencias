@@ -359,12 +359,12 @@
      "tipo": "prote"
     },
     "semillaschia": {
-     "nombre": "Semillas de Chia",
+     "nombre": "Semillas de Chia (Prote)",
      "kcal": 404.4,
      "prote": 22,
      "hc": 2.6,
      "grasas": 34,
-     "tipo": "prote" , "grasa"
+     "tipo": "prote"
     },
     "sojatexturizada": {
      "nombre": "Soja Texturizada",
@@ -486,7 +486,7 @@
       "tipo": "grasa"
     },
     "semillaschia": {
-      "nombre": "Semillas de chica (grasas)",
+      "nombre": "Semillas de chica",
       "kcal": 404.4,
       "grasas": 34,
       "prote": 22,
