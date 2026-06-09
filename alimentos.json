@@ -425,6 +425,14 @@
      "grasas": 0.5,
      "tipo": "prote"
     },
+    "griegoligero":{
+      "nombre": "Yogurt Griego Ligero"
+      "kcal": 60,
+      "prote": 5.8,
+      "hc": 4.7,
+      "grasas": 2,
+      "tipo": "prote"
+    },
     "mozzarellalight(hacendado)": {
      "nombre": "Mozzarella Light (Hacendado)",
      "kcal": 153,
