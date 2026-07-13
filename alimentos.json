@@ -33,6 +33,22 @@
       "grasas": 1.1,
       "tipo": "hc"
     },
+    "pastagabranzo": {
+      "nombre": "Pasta Garbanzos",
+      "kcal": 365,
+      "hc": 51,
+      "prote": 22,
+      "grasas": 6.1,
+      "tipo": "hc"
+    },
+    "pastalentejao": {
+      "nombre": "Pasta de Lentejas rojas",
+      "kcal": 351,
+      "hc": 55,
+      "prote": 26,
+      "grasas": 1.3, 
+      "tipo": "hc"
+    },
      "pastaintegral": {
       "nombre": "Pasta Integral",
       "kcal": 323.6,
@@ -619,6 +635,14 @@
       "grasas": 29,
       "prote": 27,
       "hc": 0.5,
+      "tipo": "grasa"
+    },
+    "quesofrescohacendado": {
+      "nombre": "Queso Fresco", 
+      "kcal": 303,
+      "grasas": 24,
+      "prote": 19,
+      "hc": 2,
       "tipo": "grasa"
     },
     "ricotta": {
