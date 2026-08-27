@@ -177,6 +177,14 @@
       "grasas": 1.6,
       "tipo": "hc"
     },
+    "ddleche": {
+      "nombre": "Dulce de leche s/A",
+      "kcal": 215,
+      "hc": 34.5,
+      "prote": 6.5,
+      "grasas": 7,
+      "tipo": "hc"
+    },
     "lentejas": {
       "nombre": "Lentejas FRASCO",
       "kcal": 85,
