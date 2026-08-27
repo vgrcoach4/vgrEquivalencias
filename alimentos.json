@@ -269,13 +269,20 @@
      "grasas": 0,
      "tipo": "prote"
     },
-
    "terneramagra": {
      "nombre": "Ternera Magra",
-     "kcal": 127.39,
+     "kcal": 172,
      "prote": 21.7,
      "hc": 0,
      "grasas": 4.51,
+     "tipo": "prote"
+    },
+    "carne": {
+     "nombre": "Carne vaca",
+     "kcal": 127.39,
+     "prote": 17,
+     "hc": 1,
+     "grasas": 12,
      "tipo": "prote"
     },
     "bondiola": {
